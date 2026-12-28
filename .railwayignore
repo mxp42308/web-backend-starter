@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!.dockerignore
+!requirements.txt
+!*.py
+!public/
+!public/**
+**/.DS_Store

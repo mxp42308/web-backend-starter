@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Backend Starter</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 id="app-name">Web Backend Starter</h1>
+    <p id="message" role="status"></p>
+
+    <section>
+      <h2>Status</h2>
+      <dl id="status"></dl>
+    </section>
+
+    <section id="signed-out" hidden>
+      <h2>Account</h2>
+      <form id="auth-form">
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" minlength="10" maxlength="128" required></label>
+        <div class="actions">
+          <button value="login">Log in</button>
+          <button value="signup" class="secondary">Sign up</button>
+          <a id="google" href="/auth/google" hidden>Continue with Google</a>
+        </div>
+      </form>
+    </section>
+
+    <section id="signed-in" hidden>
+      <h2>Account</h2>
+      <p>Signed in as <strong id="email"></strong></p>
+      <button id="logout" class="secondary">Log out</button>
+
+      <h2>Items</h2>
+      <form id="item-form">
+        <label>New item <input name="title" maxlength="200" required></label>
+        <button>Add</button>
+      </form>
+      <ul id="items"></ul>
+      <p id="no-items">No items yet.</p>
+    </section>
+  </main>
+</body>
+</html>
